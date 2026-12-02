@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will vs. Be Going To ✨ Aesthetic English</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tone.js для ніжних звукових ефектів без зовнішніх файлів -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+    <!-- Google Fonts: Playfair Display (романтичний курсив/сериф) & Quicksand (ніжний округлий шрифт) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        blush: '#FFF0F5',
+                        pinksoft: '#FFD1DC',
+                        cream: '#FFFDF9',
+                        lavender: '#E6E6FA',
+                        berry: '#5C3A47',
+                        berrylight: '#8A5E6E',
+                        rosegold: '#FF85A2',
+                        rosehover: '#FF6B8E',
+                        lilac: '#C8A2C8'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Quicksand"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -5px rgba(255, 133, 162, 0.2)',
+                        'card': '0 8px 24px rgba(92, 58, 71, 0.06)',
+                        'glow': '0 0 20px rgba(255, 133, 162, 0.45)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #FFF0F5 0%, #FFFDF9 50%, #F3E8FF 100%);
+            color: #5C3A47;
+            font-family: 'Quicksand', sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Ефект матового скла (Glassmorphism) */
+        .glass-panel {
+            background: rgba(255, 253, 249, 0.78);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1.5px solid rgba(255, 209, 220, 0.7);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 182, 193, 0.5);
+            transition: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        .glass-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px -5px rgba(255, 133, 162, 0.28);
+        }
+
+        /* 3D Flip для карток */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 1.5rem;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+
+        /* Анімація блискіток та плаваючих бантиків */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(4deg); }
+        }
+        .animate-float {
+            animation: float 4.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.12); opacity: 1; }
+        }
+        .animate-sparkle {
+            animation: pulse-soft 2.5s infinite ease-in-out;
+        }
+
+        /* Кастомний скролбар для чату */
+        .chat-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .chat-scroll::-webkit-scrollbar-track {
+            background: rgba(255, 240, 245, 0.5);
+            border-radius: 10px;
+        }
+        .chat-scroll::-webkit-scrollbar-thumb {
+            background: #FFD1DC;
+            border-radius: 10px;
+        }
+
+        /* Конфетті / Блискітки при правильній відповіді */
+        .sparkle-particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            font-size: 1.4rem;
+            animation: fallAndFade 1.4s ease-out forwards;
+        }
+        @keyframes fallAndFade {
+            0% { transform: translateY(0) scale(0.5) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-120px) scale(1.3) rotate(180deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-pinksoft selection:text-berry pb-16">
+
+    <!-- Декоративні фонові елементи (Coquette Vibes) -->
+    <div class="fixed top-6 left-6 text-3xl opacity-40 pointer-events-none animate-float hidden md:block">🎀</div>
+    <div class="fixed bottom-10 right-8 text-3xl opacity-40 pointer-events-none animate-float hidden md:block" style="animation-delay: 1.5s;">🩰</div>
+    <div class="fixed top-1/3 right-6 text-2xl opacity-30 pointer-events-none animate-sparkle hidden lg:block">✨</div>
+    <div class="fixed bottom-1/4 left-8 text-2xl opacity-30 pointer-events-none animate-sparkle hidden lg:block" style="animation-delay: 1s;">🌸</div>
+
+    <!-- Головний контейнер -->
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8">
+
+        <!-- Шапка (Header) з лічильником балів та прогресом -->
+        <header class="glass-panel rounded-3xl p-5 sm:p-6 shadow-soft mb-6 relative overflow-hidden">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-center sm:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blush border border-pinksoft text-xs font-bold tracking-wider uppercase text-rosegold mb-2">
+                        <span>🎀 A2 English Grammar Aesthetic</span>
+                    </div>
+                    <h1 class="font-serif text-3xl sm:text-4xl font-bold text-berry tracking-tight">
+                        Will <span class="italic font-normal text-rosegold">vs.</span> Be Going To
+                    </h1>
+                    <p class="text-sm text-berrylight mt-1 font-medium">
+                        Спонтанні рішення чи ідеально спланований вішліст? ✨
+                    </p>
+                </div>
+
+                <!-- Бейдж балів та звук -->
+                <div class="flex items-center gap-3">
+                    <button id="soundToggle" onclick="toggleSound()" title="Увімкнути/вимкнути ніжні звуки" class="w-11 h-11 rounded-full bg-cream border border-pinksoft flex items-center justify-center text-lg shadow-sm hover:bg-blush transition cursor-pointer">
+                        🔔
+                    </button>
+                    <div class="bg-gradient-to-r from-pinksoft/60 to-lavender/60 border border-white px-5 py-2.5 rounded-full shadow-sm flex items-center gap-2.5">
+                        <span class="text-xl animate-sparkle">💖</span>
+                        <div>
+                            <div class="text-[11px] uppercase font-bold tracking-wider text-berrylight leading-none">Sparkle Score</div>
+                            <div class="text-lg font-bold text-berry leading-tight"><span id="scoreDisplay">0</span> <span class="text-xs font-normal text-berrylight">pts</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Прогрес-бар уроку з сердечком -->
+            <div class="mt-6">
+                <div class="flex justify-between text-xs font-semibold text-berrylight mb-1.5 px-1">
+                    <span>Lesson Progress</span>
+                    <span id="progressText">Step 1 of 4 • Vibe Check</span>
+                </div>
+                <div class="w-full h-3 bg-blush rounded-full p-0.5 border border-pinksoft/60 relative">
+                    <div id="progressBar" class="h-full bg-gradient-to-r from-pinksoft via-rosegold to-lilac rounded-full transition-all duration-500 relative" style="width: 25%;">
+                        <span class="absolute -right-2.5 -top-2 text-base drop-shadow-sm">🎀</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Навігація по етапах уроку (Tabs) -->
+        <nav class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 mb-7" role="tablist">
+            <button onclick="switchTab(0)" id="tab-0" class="tab-btn active-tab flex items-center justify-center gap-2 py-3 px-4 rounded-2xl font-bold text-sm transition-all cursor-pointer shadow-sm bg-rosegold text-white border border-rosegold">
+                <span>✨</span> <span>1. Vibe Check</span>
+            </button>
+            <button onclick="switchTab(1)" id="tab-1" class="tab-btn flex items-center justify-center gap-2 py-3 px-4 rounded-2xl font-bold text-sm transition-all cursor-pointer bg-cream/90 text-berry border border-pinksoft hover:bg-blush">
+                <span>🛍️</span> <span>2. Scenarios</span>
+            </button>
+            <button onclick="switchTab(2)" id="tab-2" class="tab-btn flex items-center justify-center gap-2 py-3 px-4 rounded-2xl font-bold text-sm transition-all cursor-pointer bg-cream/90 text-berry border border-pinksoft hover:bg-blush">
+                <span>💬</span> <span>3. Bestie Chat</span>
+            </button>
+            <button onclick="switchTab(3)" id="tab-3" class="tab-btn flex items-center justify-center gap-2 py-3 px-4 rounded-2xl font-bold text-sm transition-all cursor-pointer bg-cream/90 text-berry border border-pinksoft hover:bg-blush">
+                <span>🔮</span> <span>4. Speaking</span>
+            </button>
+        </nav>
+
+        <!-- ==================== МОДУЛЬ 1: QUICK VIBE CHECK (RULES) ==================== -->
+        <section id="module-0" class="module-section space-y-6">
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 shadow-card">
+                <div class="text-center max-w-xl mx-auto mb-7">
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-berry">Quick Vibe Check 🎀</h2>
+                    <p class="text-sm sm:text-base text-berrylight mt-2">
+                        Обидві форми говорять про майбутнє, але мають зовсім різний настрій! Натисни на картку, щоб побачити життєвий приклад.
+                    </p>
+                </div>
+
+                <!-- Дві колонки порівняння -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Картка WILL -->
+                    <div class="rounded-3xl bg-gradient-to-b from-blush to-cream border-2 border-pinksoft p-6 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-4 py-1.5 rounded-full bg-rosegold text-white font-bold text-sm shadow-sm">
+                                    ⚡ WILL ('ll / won't)
+                                </span>
+                                <span class="text-2xl">🦋</span>
+                            </div>
+                            <h3 class="font-serif italic text-xl font-bold text-berry mb-3">
+                                "In the moment" & Magic Vibes
+                            </h3>
+                            <ul class="space-y-3 text-sm text-berry">
+                                <li class="flex items-start gap-2.5 bg-white/80 p-3 rounded-2xl border border-pinksoft/50">
+                                    <span class="text-base">⚡</span>
+                                    <div>
+                                        <strong class="text-rosegold">Спонтанне рішення:</strong> ти вирішила це прямо зараз, у секунду розмови.
+                                        <div class="mt-1 italic font-semibold text-berry">"Ooh, iced strawberry matcha! I<strong>'ll have</strong> that!"</div>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-2.5 bg-white/80 p-3 rounded-2xl border border-pinksoft/50">
+                                    <span class="text-base">🤝</span>
+                                    <div>
+                                        <strong class="text-rosegold">Обіцянка чи пропозиція допомоги:</strong> хочеш підтримати подругу.
+                                        <div class="mt-1 italic font-semibold text-berry">"Don't worry, I<strong>'ll help</strong> you choose an outfit!"</div>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-2.5 bg-white/80 p-3 rounded-2xl border border-pinksoft/50">
+                                    <span class="text-base">🔮</span>
+                                    <div>
+                                        <strong class="text-rosegold">Прогноз без доказів:</strong> твої думки, інтуїція (часто зі словами <em>I think, maybe, probably</em>).
+                                        <div class="mt-1 italic font-semibold text-berry">"I think this movie <strong>will be</strong> super cute!"</div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-pinksoft/60 text-xs text-center text-berrylight font-semibold">
+                            Formula: Subject + <span class="text-rosegold font-bold">will / 'll</span> + Verb (V1)
+                        </div>
+                    </div>
+
+                    <!-- Картка BE GOING TO -->
+                    <div class="rounded-3xl bg-gradient-to-b from-lavender/60 to-cream border-2 border-lilac/60 p-6 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="px-4 py-1.5 rounded-full bg-berry text-white font-bold text-sm shadow-sm">
+                                    📅 BE GOING TO
+                                </span>
+                                <span class="text-2xl">🧸</span>
+                            </div>
+                            <h3 class="font-serif italic text-xl font-bold text-berry mb-3">
+                                "Vision Board" & Clear Clues
+                            </h3>
+                            <ul class="space-y-3 text-sm text-berry">
+                                <li class="flex items-start gap-2.5 bg-white/80 p-3 rounded-2xl border border-lilac/40">
+                                    <span class="text-base">✈️</span>
+                                    <div>
+                                        <strong class="text-purple-700">Вже готовий план або намір:</strong> ти подумала про це заздалегідь (купила квитки, записала в планер).
+                                        <div class="mt-1 italic font-semibold text-berry">"I<strong>'m going to fly</strong> to Paris next month! Look at my tickets!"</div>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-2.5 bg-white/80 p-3 rounded-2xl border border-lilac/40">
+                                    <span class="text-base">👀</span>
+                                    <div>
+                                        <strong class="text-purple-700">Прогноз за очевидними доказами:</strong> ти бачиш це на власні очі прямо зараз!
+                                        <div class="mt-1 italic font-semibold text-berry">"Look at those dark clouds! It<strong>'s going to rain</strong>!"</div>
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-2.5 bg-white/80 p-3 rounded-2xl border border-lilac/40">
+                                    <span class="text-base">💅</span>
+                                    <div>
+                                        <strong class="text-purple-700">Особиста ціль / намір:</strong> навіть без квитків, але ти це вже вирішила раніше.
+                                        <div class="mt-1 italic font-semibold text-berry">"Tonight, I<strong>'m going to do</strong> a skincare routine."</div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="mt-5 pt-3 border-t border-lilac/50 text-xs text-center text-berrylight font-semibold">
+                            Formula: Subject + <span class="text-purple-700 font-bold">am / is / are going to</span> + Verb (V1)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Міні-шпаргалка "Чек-лист" -->
+                <div class="mt-6 bg-white/90 rounded-2xl p-4 border border-pinksoft flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">💡</span>
+                        <p class="text-sm text-berry">
+                            <strong>Золоте правило:</strong> Рішення народилося <em>в цю секунду</em>? → <strong>WILL</strong>. Рішення вже <em>живе у твоїй голові чи планері</em>? → <strong>BE GOING TO</strong>.
+                        </p>
+                    </div>
+                    <button onclick="switchTab(1)" class="shrink-0 px-6 py-2.5 rounded-full bg-rosegold hover:bg-rosehover text-white font-bold text-sm shadow-soft transition cursor-pointer">
+                        Почати практику 🛍️ →
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== МОДУЛЬ 2: AESTHETIC SCENARIOS (QUIZ) ==================== -->
+        <section id="module-1" class="module-section hidden space-y-6">
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 shadow-card">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-rosegold">Interactive Practice</span>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-berry">Aesthetic Scenarios 🛍️</h2>
+                    </div>
+                    <div class="px-4 py-1.5 rounded-full bg-blush border border-pinksoft text-sm font-bold text-berry">
+                        Question <span id="quizCurrentNum">1</span> / <span id="quizTotalNum">10</span>
+                    </div>
+                </div>
+
+                <!-- Контейнер питання квізу -->
+                <div id="quizContainer" class="bg-white/90 rounded-3xl p-6 sm:p-7 border border-pinksoft shadow-sm">
+                    <div class="flex items-center gap-2 text-xs font-bold text-berrylight uppercase tracking-wider mb-3">
+                        <span id="quizContextTag" class="px-3 py-1 rounded-full bg-lavender/70 text-berry">☕ Coffee Date</span>
+                    </div>
+                    
+                    <p id="quizSentence" class="text-lg sm:text-xl font-semibold text-berry leading-relaxed mb-6">
+                        <!-- Сюди підставляється речення -->
+                    </p>
+
+                    <!-- Варіанти відповідей -->
+                    <div id="quizOptions" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                        <!-- Кнопки варіантів -->
+                    </div>
+
+                    <!-- Фідбек та пояснення українською -->
+                    <div id="quizFeedback" class="hidden mt-6 p-4 rounded-2xl border transition-all">
+                        <div class="flex items-start gap-3">
+                            <span id="feedbackIcon" class="text-2xl">✨</span>
+                            <div>
+                                <h4 id="feedbackTitle" class="font-bold text-base"></h4>
+                                <p id="feedbackExplanation" class="text-sm mt-1 leading-relaxed"></p>
+                            </div>
+                        </div>
+                        <div class="mt-4 flex justify-end">
+                            <button id="nextQuizBtn" onclick="nextQuizQuestion()" class="px-6 py-2.5 rounded-full bg-berry hover:bg-berry/90 text-white font-bold text-sm shadow-sm transition cursor-pointer">
+                                Наступне питання ✨ →
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== МОДУЛЬ 3: TEXTING BESTIE (CHAT ROLEPLAY) ==================== -->
+        <section id="module-2" class="module-section hidden space-y-6">
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 shadow-card">
+                <div class="text-center max-w-lg mx-auto mb-6">
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-berry">Texting Bestie 💬</h2>
+                    <p class="text-sm text-berrylight mt-1">
+                        Твоя подруга Хлоя пише тобі в Direct, щоб спланувати суботній бранч! Обирай правильні відповіді, щоб підтримати діалог.
+                    </p>
+                </div>
+
+                <!-- Вікно телефону / Instagram DM -->
+                <div class="max-w-md mx-auto bg-cream rounded-[2rem] border-4 border-pinksoft shadow-soft overflow-hidden">
+                    <!-- Шапка чату -->
+                    <div class="bg-gradient-to-r from-blush to-lavender/60 px-5 py-3.5 border-b border-pinksoft flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-rosegold text-white flex items-center justify-center font-serif italic font-bold text-lg shadow-sm relative">
+                                C
+                                <span class="w-2.5 h-2.5 bg-emerald-400 border-2 border-white rounded-full absolute bottom-0 right-0"></span>
+                            </div>
+                            <div>
+                                <div class="font-bold text-sm text-berry flex items-center gap-1">
+                                    Chloe ✨ <span class="text-xs text-rosegold">🎀</span>
+                                </div>
+                                <div class="text-[11px] text-berrylight">Active now • Bestie</div>
+                            </div>
+                        </div>
+                        <button onclick="resetChat()" title="Почати чат заново" class="text-xs font-bold text-berrylight hover:text-rosegold px-2.5 py-1 rounded-full bg-white/70 border border-pinksoft cursor-pointer">
+                            ↻ Reset
+                        </button>
+                    </div>
+
+                    <!-- Повідомлення -->
+                    <div id="chatMessages" class="p-4 h-80 overflow-y-auto chat-scroll space-y-3 bg-white/60">
+                        <!-- Повідомлення додаються динамічно -->
+                    </div>
+
+                    <!-- Панель вибору відповіді учня -->
+                    <div id="chatChoicesArea" class="p-4 bg-blush/70 border-t border-pinksoft space-y-2">
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-berrylight mb-1">Обери свою відповідь:</div>
+                        <div id="chatButtons" class="space-y-2">
+                            <!-- Кнопки вибору -->
+                        </div>
+                        <div id="chatHint" class="hidden text-xs text-rose-700 bg-white/90 p-2.5 rounded-xl border border-pinksoft mt-2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== МОДУЛЬ 4: SPEAKING CARDS (VISION BOARD & PLOT TWIST) ==================== -->
+        <section id="module-3" class="module-section hidden space-y-6">
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 shadow-card">
+                <div class="text-center max-w-xl mx-auto mb-8">
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-berry">Speaking Lounge 🔮</h2>
+                    <p class="text-sm sm:text-base text-berrylight mt-1">
+                        Час попрактикувати розмовну англійську з викладачем! Натискай на колоди карток, щоб витягнути завдання та відповісти вголос.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Колода 1: Vision Board (Be going to) -->
+                    <div class="bg-gradient-to-br from-lavender/60 via-white to-blush rounded-3xl p-6 border-2 border-lilac/60 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3.5 py-1 rounded-full bg-berry text-white text-xs font-bold">
+                                    📅 PLANS • BE GOING TO
+                                </span>
+                                <span class="text-2xl">🪞</span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-berry mb-1">My Vision Board</h3>
+                            <p class="text-xs text-berrylight mb-5">Розкажи про свої плани та мрії, використовуючи <strong>I'm going to...</strong></p>
+
+                            <!-- Картка -->
+                            <div id="visionCard" class="bg-white rounded-2xl p-5 border border-lilac/50 shadow-sm min-h-[160px] flex flex-col justify-center items-center text-center transition-all">
+                                <span id="visionEmoji" class="text-3xl mb-2">✨</span>
+                                <p id="visionPrompt" class="font-bold text-berry text-base sm:text-lg">
+                                    Your Dream Weekend
+                                </p>
+                                <p id="visionStarter" class="text-xs sm:text-sm italic text-purple-700 mt-2 bg-lavender/40 px-3 py-1.5 rounded-xl">
+                                    "This weekend, I'm going to..."
+                                </p>
+                            </div>
+                        </div>
+
+                        <button onclick="drawVisionCard()" class="mt-5 w-full py-3 rounded-full bg-berry hover:bg-berry/90 text-white font-bold text-sm shadow-sm transition cursor-pointer flex items-center justify-center gap-2">
+                            <span>Витягнути нову карту мрій</span> <span>✨</span>
+                        </button>
+                    </div>
+
+                    <!-- Колода 2: Plot Twist! (Will) -->
+                    <div class="bg-gradient-to-br from-blush via-white to-pinksoft/50 rounded-3xl p-6 border-2 border-pinksoft shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3.5 py-1 rounded-full bg-rosegold text-white text-xs font-bold">
+                                    ⚡ SPONTANEOUS • WILL
+                                </span>
+                                <span class="text-2xl">🎭</span>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-berry mb-1">Plot Twist!</h3>
+                            <p class="text-xs text-berrylight mb-5">Ой! Сталася несподіванка! Відреагуй миттєво, використовуючи <strong>I'll...</strong></p>
+
+                            <!-- Картка -->
+                            <div id="twistCard" class="bg-white rounded-2xl p-5 border border-pinksoft shadow-sm min-h-[160px] flex flex-col justify-center items-center text-center transition-all">
+                                <span id="twistEmoji" class="text-3xl mb-2">🧋</span>
+                                <p id="twistPrompt" class="font-bold text-berry text-base sm:text-lg">
+                                    Oh no! You spilled iced coffee on your favorite white top!
+                                </p>
+                                <p id="twistStarter" class="text-xs sm:text-sm italic text-rosegold mt-2 bg-blush px-3 py-1.5 rounded-xl">
+                                    "Oh no! I'll..."
+                                </p>
+                            </div>
+                        </div>
+
+                        <button onclick="drawTwistCard()" class="mt-5 w-full py-3 rounded-full bg-rosegold hover:bg-rosehover text-white font-bold text-sm shadow-soft transition cursor-pointer flex items-center justify-center gap-2">
+                            <span>Новий сюжетний поворот</span> <span>⚡</span>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Кнопка завершення уроку -->
+                <div class="mt-8 text-center pt-6 border-t border-pinksoft/60">
+                    <p class="text-sm text-berrylight mb-3">Впоралися з усіма картками? Час святкувати успіх!</p>
+                    <button onclick="openCelebrationModal()" class="px-8 py-3.5 rounded-full bg-gradient-to-r from-rosegold to-lilac text-white font-bold text-base shadow-glow hover:scale-105 transition cursor-pointer">
+                        Завершити урок та отримати нагороду 👑✨
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Модальне вікно привітання (замість alert) -->
+    <div id="celebrationModal" class="fixed inset-0 bg-berry/40 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-cream border-2 border-pinksoft rounded-[2rem] max-w-md w-full p-7 text-center shadow-2xl relative animate-float">
+            <div class="text-5xl mb-3">👑🎀✨</div>
+            <h3 class="font-serif text-3xl font-bold text-berry mb-2">You nailed it, bestie!</h3>
+            <p class="text-sm text-berrylight leading-relaxed mb-4">
+                Ти неймовірно попрацювала сьогодні! Тепер ти точно знаєш, коли звучати спонтанно з <strong class="text-rosegold">will</strong>, а коли впевнено ділитися планами з <strong class="text-berry">be going to</strong>.
+            </p>
+            <div class="bg-blush rounded-2xl p-4 border border-pinksoft mb-6">
+                <div class="text-xs uppercase font-bold tracking-wider text-berrylight">Твій фінальний результат</div>
+                <div class="text-3xl font-bold text-rosegold mt-1"><span id="finalScoreModal">0</span> Sparkle Points 💖</div>
+            </div>
+            <button onclick="closeCelebrationModal()" class="w-full py-3 rounded-full bg-rosegold hover:bg-rosehover text-white font-bold text-sm shadow-soft transition cursor-pointer">
+                Супер! Продовжити ✨
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // ==================== ДАНІ УРОКУ ====================
+
+        // 1. Питання для квізу (10 сучасних естетичних ситуацій рівня А2)
+        const quizData = [
+            {
+                tag: "☕ Aesthetic Café",
+                sentence: "Waiter: 'What would you like to drink?' — You: 'Hmm, everything looks yummy! I ___ have an iced vanilla latte, please.'",
+                options: ["will", "am going to"],
+                correct: 0,
+                explanation: "Це спонтанне рішення, прийняте прямо біля каси в момент замовлення! Тому використовуємо 'will' (I'll have)."
+            },
+            {
+                tag: "✈️ Girls' Trip",
+                sentence: "Look! I already bought the plane tickets and booked a cute pink hotel. We ___ fly to Rome next Friday!",
+                options: ["will", "are going to"],
+                correct: 1,
+                explanation: "Квитки вже куплені, готель заброньовано — це на 100% готовий план на майбутнє, тому 'are going to'."
+            },
+            {
+                tag: "🌦️ Outfit Check",
+                sentence: "Look at those huge grey clouds outside! Don't wear your white sneakers — it ___ rain!",
+                options: ["will", "is going to"],
+                correct: 1,
+                explanation: "Ми бачимо очевидний доказ прямо зараз (темні хмари на небі). Прогноз за доказами = 'is going to'."
+            },
+            {
+                tag: "💄 Bestie Emergency",
+                sentence: "Bestie: 'Oh no, I forgot my lip gloss at home!' — You: 'Don't worry, babe! I ___ share mine with you.'",
+                options: ["will", "am going to"],
+                correct: 0,
+                explanation: "Це миттєва пропозиція допомоги подрузі в цю секунду — використовуємо 'will' (I'll share)."
+            },
+            {
+                tag: "🔮 Astrology & Vibes",
+                sentence: "I don't know why, but I have a feeling that this summer ___ be the best summer of our lives!",
+                options: ["will", "is going to"],
+                correct: 0,
+                explanation: "Це особисте передбачення/інтуїція без фізичних доказів ('I have a feeling'), тому підходить 'will'."
+            },
+            {
+                tag: "🛍️ Shopping Spree",
+                sentence: "Why are you carrying your big tote bag? — 'Because I ___ buy some new skincare products at Sephora!'",
+                options: ["will", "am going to"],
+                correct: 1,
+                explanation: "Вона вже взяла велику сумку з конкретним наміром піти на шопінг. Це заздалегідь продуманий намір -> 'am going to'."
+            },
+            {
+                tag: "📱 Phone Battery",
+                sentence: "Your phone is at 1% battery! — 'Oh, thanks for telling me! I ___ plug it in right now.'",
+                options: ["will", "am going to"],
+                correct: 0,
+                explanation: "Рішення поставити телефон на зарядку виникло миттєво після нагадування -> 'will' (I'll plug it in)."
+            },
+            {
+                tag: "🎂 Birthday Party",
+                sentence: "Mia bought balloons, a strawberry cake, and fairy lights. She ___ have a sleepover party tonight!",
+                options: ["will", "is going to"],
+                correct: 1,
+                explanation: "Усе вже підготовлено для вечірки! Це чіткий план та очевидні докази -> 'is going to'."
+            },
+            {
+                tag: "💌 Pinky Promise",
+                sentence: "Please don't tell anyone my secret! — 'I promise I ___ tell a soul! Your secret is safe with me.'",
+                options: ["won't", "am not going to"],
+                correct: 0,
+                explanation: "Обіцянки ('I promise') в англійській мові завжди будуються через will / won't!"
+            },
+            {
+                tag: "🍰 Dessert O'Clock",
+                sentence: "Careful with that plate! You're holding it with one hand — you ___ drop the cupcake!",
+                options: ["will", "are going to"],
+                correct: 1,
+                explanation: "Ми бачимо небезпечну ситуацію прямо зараз (тарілка нахилилася), ось-ось впаде -> 'are going to'."
+            }
+        ];
+
+        // 2. Сценарій чату з подругою (Instagram DM)
+        const chatSteps = [
+            {
+                chloeMsg: "Hey bestie!! 💕 Are you free this Saturday morning? What are your plans?",
+                choices: [
+                    {
+                        text: "Hey! Actually, I'm going to go to a Pilates class at 10 AM, then I'm free! 🧘‍♀️",
+                        correct: true,
+                        feedback: ""
+                    },
+                    {
+                        text: "Hey! Actually, I will go to a Pilates class at 10 AM, then I'm free! 🧘‍♀️",
+                        correct: false,
+                        feedback: "Підказка: заняття з пілатесу о 10 ранку — це вже запланована подія в розкладі! Краще використати 'I'm going to'."
+                    }
+                ]
+            },
+            {
+                chloeMsg: "Ooh love that! ✨ So after Pilates, we are going to try that new Parisian bakery downtown! Look at their menu I just sent you 🥐🍓",
+                choices: [
+                    {
+                        text: "OMG those pink croissants look amazing! I'm going to order the strawberry one! 🤤",
+                        correct: false,
+                        feedback: "Підказка: ти щойно побачила меню і вирішила прямо в цю секунду! Для спонтанного вибору страви обирай 'I'll order'."
+                    },
+                    {
+                        text: "OMG those pink croissants look amazing! I'll order the strawberry one! 🤤",
+                        correct: true,
+                        feedback: ""
+                    }
+                ]
+            },
+            {
+                chloeMsg: "Yum!! Also, my camera is broken 😭 Can we take aesthetic photos on your iPhone?",
+                choices: [
+                    {
+                        text: "Of course! I'll bring my portable charger too so we can take 1000 pics! 📸✨",
+                        correct: true,
+                        feedback: ""
+                    },
+                    {
+                        text: "Of course! I'm going to bring my portable charger too so we can take 1000 pics! 📸✨",
+                        correct: false,
+                        feedback: "Підказка: це спонтанна обіцянка / пропозиція допомоги у відповідь на проблему подруги -> 'I'll bring'."
+                    }
+                ]
+            },
+            {
+                chloeMsg: "You're literally an angel!! 👼 See you Saturday at 11:30! Can't wait 🎀💖",
+                choices: [] // Кінець діалогу
+            }
+        ];
+
+        // 3. Колоди для Speaking (Модуль 4)
+        const visionPrompts = [
+            { emoji: "🛁", title: "Tonight's Self-Care Routine", starter: "\"Tonight after our lesson, I'm going to...\"" },
+            { emoji: "✈️", title: "Your Next Vacation / Trip", starter: "\"Next summer / holiday, I'm going to visit...\"" },
+            { emoji: "🛍️", title: "Your Next Shopping Wishlist", starter: "\"Soon, I'm going to buy...\"" },
+            { emoji: "🎬", title: "Cozy Friday Movie Night", starter: "\"This Friday evening, I'm going to watch...\"" },
+            { emoji: "🎂", title: "Your Next Birthday Vibe", starter: "\"For my next birthday, I'm going to...\"" },
+            { emoji: "🌸", title: "A New Hobby or Skill", starter: "\"This year, I'm going to learn / try...\"" }
+        ];
+
+        const twistPrompts = [
+            { emoji: "🧋", title: "Oh no! You spilled iced coffee on your favorite white top!", starter: "\"Oh no! I'll...\"" },
+            { emoji: "🌧️", title: "Surprise! You are at a café and it suddenly starts pouring rain, and you have no umbrella!", starter: "\"Look at the rain! I'll...\"" },
+            { emoji: "🎁", title: "Plot twist! Your bestie texts you: 'I'm outside your house with surprise ice cream!'", starter: "\"OMG! I'll...\"" },
+            { emoji: "💳", title: "You are at the checkout with cute clothes, and you realize you left your wallet at home!", starter: "\"Oops! I'll...\"" },
+            { emoji: "🐶", title: "A super cute stray puppy follows you home and looks hungry!", starter: "\"Aww, poor baby! I'll...\"" },
+            { emoji: "🎤", title: "Your favorite song comes on at a party and everyone looks at you to dance!", starter: "\"I love this song! I'll...\"" }
+        ];
+
+        // ==================== СТАН ДОДАТКУ ====================
+        let score = 0;
+        let soundEnabled = true;
+        let currentTab = 0;
+        let currentQuizIdx = 0;
+        let quizAnswered = false;
+        let currentChatStep = 0;
+        let visionIdx = 0;
+        let twistIdx = 0;
+
+        // ==================== ЗВУКОВІ ЕФЕКТИ (Tone.js) ====================
+        function playSparkleSound(type = 'success') {
+            if (!soundEnabled) return;
+            try {
+                if (Tone.context.state !== 'running') {
+                    Tone.start();
+                }
+                const synth = new Tone.PolySynth(Tone.Synth, {
+                    oscillator: { type: "sine" },
+                    envelope: { attack: 0.02, decay: 0.2, sustain: 0.1, release: 0.6 }
+                }).toDestination();
+                synth.volume.value = -10;
+
+                if (type === 'success') {
+                    synth.triggerAttackRelease(["C5", "E5", "G5", "B5"], "16n");
+                } else if (type === 'pop') {
+                    synth.triggerAttackRelease(["G5"], "32n");
+                } else if (type === 'gentle') {
+                    synth.triggerAttackRelease(["E4", "C4"], "8n");
+                }
+            } catch (e) {
+                // Ігноруємо помилки аудіо, якщо браузер блокує автозапуск
+            }
+        }
+
+        function toggleSound() {
+            soundEnabled = !soundEnabled;
+            const btn = document.getElementById('soundToggle');
+            btn.textContent = soundEnabled ? '🔔' : '🔕';
+            if (soundEnabled) playSparkleSound('pop');
+        }
+
+        // Анімація блискіток на екрані
+        function spawnSparkles(x, y) {
+            const emojis = ['✨', '💖', '🎀', '🌸', '⭐'];
+            for (let i = 0; i < 7; i++) {
+                const el = document.createElement('div');
+                el.className = 'sparkle-particle';
+                el.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+                const offsetX = (Math.random() - 0.5) * 120;
+                const offsetY = (Math.random() - 0.5) * 40;
+                el.style.left = `${(x || window.innerWidth / 2) + offsetX}px`;
+                el.style.top = `${(y || window.innerHeight / 2) + offsetY}px`;
+                document.body.appendChild(el);
+                setTimeout(() => el.remove(), 1400);
+            }
+        }
+
+        function addScore(points, event) {
+            score += points;
+            document.getElementById('scoreDisplay').textContent = score;
+            if (event) {
+                spawnSparkles(event.clientX, event.clientY);
+            } else {
+                spawnSparkles();
+            }
+        }
+
+        // ==================== НАВІГАЦІЯ ПО ВКЛАДКАХ ====================
+        function switchTab(index) {
+            currentTab = index;
+            playSparkleSound('pop');
+
+            // Оновлюємо видимість секцій
+            document.querySelectorAll('.module-section').forEach((sec, idx) => {
+                sec.classList.toggle('hidden', idx !== index);
+            });
+
+            // Оновлюємо стилі вкладок
+            document.querySelectorAll('.tab-btn').forEach((btn, idx) => {
+                if (idx === index) {
+                    btn.className = "tab-btn active-tab flex items-center justify-center gap-2 py-3 px-4 rounded-2xl font-bold text-sm transition-all cursor-pointer shadow-sm bg-rosegold text-white border border-rosegold";
+                } else {
+                    btn.className = "tab-btn flex items-center justify-center gap-2 py-3 px-4 rounded-2xl font-bold text-sm transition-all cursor-pointer bg-cream/90 text-berry border border-pinksoft hover:bg-blush";
+                }
+            });
+
+            // Оновлюємо прогрес-бар
+            const stepNames = [
+                "Step 1 of 4 • Vibe Check",
+                "Step 2 of 4 • Aesthetic Scenarios",
+                "Step 3 of 4 • Texting Bestie",
+                "Step 4 of 4 • Speaking Lounge"
+            ];
+            document.getElementById('progressText').textContent = stepNames[index];
+            document.getElementById('progressBar').style.width = `${(index + 1) * 25}%`;
+        }
+
+        // ==================== ЛОГІКА МОДУЛЯ 2: КВІЗ ====================
+        function renderQuizQuestion() {
+            quizAnswered = false;
+            const q = quizData[currentQuizIdx];
+            document.getElementById('quizCurrentNum').textContent = currentQuizIdx + 1;
+            document.getElementById('quizTotalNum').textContent = quizData.length;
+            document.getElementById('quizContextTag').textContent = q.tag;
+            
+            // Підсвічуємо пропуск гарним бейджем
+            const formattedSentence = q.sentence.replace('___', '<span class="inline-block px-3 py-0.5 mx-1 rounded-xl bg-blush border-b-2 border-rosegold text-rosegold font-bold">?</span>');
+            document.getElementById('quizSentence').innerHTML = formattedSentence;
+
+            const optionsContainer = document.getElementById('quizOptions');
+            optionsContainer.innerHTML = '';
+
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement('button');
+                btn.className = "w-full py-3.5 px-5 rounded-2xl border-2 border-pinksoft bg-cream hover:bg-blush text-berry font-bold text-base transition-all cursor-pointer text-center shadow-sm";
+                btn.textContent = opt;
+                btn.onclick = (e) => handleQuizAnswer(idx, btn, e);
+                optionsContainer.appendChild(btn);
+            });
+
+            document.getElementById('quizFeedback').classList.add('hidden');
+        }
+
+        function handleQuizAnswer(selectedIdx, btnElement, event) {
+            if (quizAnswered) return;
+            quizAnswered = true;
+
+            const q = quizData[currentQuizIdx];
+            const isCorrect = selectedIdx === q.correct;
+            const allBtns = document.getElementById('quizOptions').querySelectorAll('button');
+
+            allBtns.forEach((b, i) => {
+                b.disabled = true;
+                b.classList.remove('hover:bg-blush', 'cursor-pointer');
+                if (i === q.correct) {
+                    b.className = "w-full py-3.5 px-5 rounded-2xl border-2 border-emerald-400 bg-emerald-50 text-emerald-800 font-bold text-base text-center shadow-sm";
+                    b.innerHTML = `✨ ${q.options[i]}`;
+                } else if (i === selectedIdx && !isCorrect) {
+                    b.className = "w-full py-3.5 px-5 rounded-2xl border-2 border-rose-400 bg-rose-50 text-rose-800 font-bold text-base text-center opacity-80";
+                } else {
+                    b.classList.add('opacity-50');
+                }
+            });
+
+            // Заповнюємо пропуск у реченні правильною відповіддю
+            document.getElementById('quizSentence').innerHTML = q.sentence.replace('___', `<span class="inline-block px-3 py-0.5 mx-1 rounded-xl bg-emerald-100 text-emerald-800 font-bold underline decoration-wavy">${q.options[q.correct]}</span>`);
+
+            const fbBox = document.getElementById('quizFeedback');
+            fbBox.classList.remove('hidden', 'bg-emerald-50/90', 'border-emerald-300', 'bg-rose-50/90', 'border-rose-300');
+
+            if (isCorrect) {
+                playSparkleSound('success');
+                addScore(10, event);
+                fbBox.classList.add('bg-emerald-50/90', 'border-emerald-300');
+                document.getElementById('feedbackIcon').textContent = '💖';
+                document.getElementById('feedbackTitle').textContent = 'Slay! Абсолютно вірно! (+10 pts)';
+                document.getElementById('feedbackTitle').className = 'font-bold text-base text-emerald-800';
+            } else {
+                playSparkleSound('gentle');
+                fbBox.classList.add('bg-rose-50/90', 'border-rose-300');
+                document.getElementById('feedbackIcon').textContent = '🎀';
+                document.getElementById('feedbackTitle').textContent = 'Майже! Зверни увагу на підказку:';
+                document.getElementById('feedbackTitle').className = 'font-bold text-base text-rose-800';
+            }
+
+            document.getElementById('feedbackExplanation').textContent = q.explanation;
+
+            const nextBtn = document.getElementById('nextQuizBtn');
+            if (currentQuizIdx === quizData.length - 1) {
+                nextBtn.textContent = 'Перейти до чату з подругою 💬 →';
+            } else {
+                nextBtn.textContent = 'Наступне питання ✨ →';
+            }
+        }
+
+        function nextQuizQuestion() {
+            if (currentQuizIdx < quizData.length - 1) {
+                currentQuizIdx++;
+                renderQuizQuestion();
+            } else {
+                switchTab(2);
+            }
+        }
+
+        // ==================== ЛОГІКА МОДУЛЯ 3: ЧАТ З ПОДРУГОЮ ====================
+        function initChat() {
+            currentChatStep = 0;
+            const chatBox = document.getElementById('chatMessages');
+            chatBox.innerHTML = '';
+            appendChloeMessage(chatSteps[0].chloeMsg);
+            renderChatChoices();
+        }
+
+        function appendChloeMessage(text) {
+            const chatBox = document.getElementById('chatMessages');
+            const wrapper = document.createElement('div');
+            wrapper.className = "flex items-end gap-2 max-w-[85%]";
+            wrapper.innerHTML = `
+                <div class="w-7 h-7 rounded-full bg-rosegold text-white flex items-center justify-center text-xs font-serif italic font-bold shrink-0">C</div>
+                <div class="bg-blush border border-pinksoft/80 text-berry text-sm px-4 py-2.5 rounded-2xl rounded-bl-sm shadow-xs">
+                    ${text}
+                </div>
+            `;
+            chatBox.appendChild(wrapper);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        function appendStudentMessage(text) {
+            const chatBox = document.getElementById('chatMessages');
+            const wrapper = document.createElement('div');
+            wrapper.className = "flex justify-end";
+            wrapper.innerHTML = `
+                <div class="bg-gradient-to-r from-rosegold to-pink-400 text-white text-sm px-4 py-2.5 rounded-2xl rounded-br-sm max-w-[85%] shadow-xs font-medium">
+                    ${text}
+                </div>
+            `;
+            chatBox.appendChild(wrapper);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        function renderChatChoices() {
+            const step = chatSteps[currentChatStep];
+            const btnArea = document.getElementById('chatButtons');
+            const hintBox = document.getElementById('chatHint');
+            btnArea.innerHTML = '';
+            hintBox.classList.add('hidden');
+
+            if (!step.choices || step.choices.length === 0) {
+                btnArea.innerHTML = `
+                    <div class="text-center py-2">
+                        <p class="text-xs font-bold text-berry mb-2">✨ Діалог завершено! Ти супер співрозмовниця!</p>
+                        <button onclick="switchTab(3)" class="px-5 py-2 rounded-full bg-berry text-white text-xs font-bold shadow-sm hover:bg-berry/90 cursor-pointer">
+                            Перейти до Speaking Lounge 🔮 →
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            step.choices.forEach(choice => {
+                const btn = document.createElement('button');
+                btn.className = "w-full text-left p-3 rounded-2xl bg-white hover:bg-lavender/40 border border-pinksoft text-xs sm:text-sm font-semibold text-berry transition cursor-pointer shadow-2xs";
+                btn.textContent = choice.text;
+                btn.onclick = (e) => {
+                    if (choice.correct) {
+                        playSparkleSound('success');
+                        addScore(15, e);
+                        appendStudentMessage(choice.text);
+                        hintBox.classList.add('hidden');
+                        currentChatStep++;
+                        
+                        // Імітація друкування подруги
+                        btnArea.innerHTML = '<div class="text-xs italic text-berrylight text-center py-2">Chloe is typing... ✨</div>';
+                        setTimeout(() => {
+                            appendChloeMessage(chatSteps[currentChatStep].chloeMsg);
+                            renderChatChoices();
+                        }, 650);
+                    } else {
+                        playSparkleSound('gentle');
+                        btn.classList.add('border-rose-400', 'bg-rose-50');
+                        hintBox.textContent = choice.feedback;
+                        hintBox.classList.remove('hidden');
+                    }
+                };
+                btnArea.appendChild(btn);
+            });
+        }
+
+        function resetChat() {
+            playSparkleSound('pop');
+            initChat();
+        }
+
+        // ==================== ЛОГІКА МОДУЛЯ 4: SPEAKING CARDS ====================
+        function drawVisionCard() {
+            playSparkleSound('pop');
+            visionIdx = (visionIdx + 1) % visionPrompts.length;
+            const card = visionPrompts[visionIdx];
+            const el = document.getElementById('visionCard');
+            el.classList.add('scale-95', 'opacity-70');
+            setTimeout(() => {
+                document.getElementById('visionEmoji').textContent = card.emoji;
+                document.getElementById('visionPrompt').textContent = card.title;
+                document.getElementById('visionStarter').textContent = card.starter;
+                el.classList.remove('scale-95', 'opacity-70');
+            }, 180);
+        }
+
+        function drawTwistCard() {
+            playSparkleSound('pop');
+            twistIdx = (twistIdx + 1) % twistPrompts.length;
+            const card = twistPrompts[twistIdx];
+            const el = document.getElementById('twistCard');
+            el.classList.add('scale-95', 'opacity-70');
+            setTimeout(() => {
+                document.getElementById('twistEmoji').textContent = card.emoji;
+                document.getElementById('twistPrompt').textContent = card.title;
+                document.getElementById('twistStarter').textContent = card.starter;
+                el.classList.remove('scale-95', 'opacity-70');
+            }, 180);
+        }
+
+        // ==================== ФІНАЛЬНА МОДАЛКА ====================
+        function openCelebrationModal() {
+            playSparkleSound('success');
+            spawnSparkles();
+            document.getElementById('finalScoreModal').textContent = score;
+            document.getElementById('celebrationModal').classList.remove('hidden');
+        }
+
+        function closeCelebrationModal() {
+            document.getElementById('celebrationModal').classList.add('hidden');
+        }
+
+        // Ініціалізація при завантаженні сторінки
+        window.onload = function() {
+            renderQuizQuestion();
+            initChat();
+        };
+    </script>
+</body>
+</html>
